@@ -2,7 +2,7 @@
 
 Windows 우클릭으로 영상을 **ProRes 422 HQ 10비트 MOV** 또는 **PNG 16비트 RGB 시퀀스**로 변환합니다. 한국어·영어 UI, 여러 파일 대기열, 진행률, 취소를 지원합니다.
 
-기존 8비트 전용 도구를 대체합니다. 현재 버전에는 8비트 변환 기능이 없습니다. 기존 저장소 주소는 업데이트 호환성을 위해 유지합니다.
+기존 8비트 전용 도구를 대체합니다. 현재 버전에는 8비트 변환 기능이 없습니다. 저장소 이름은 현재 기능에 맞춰 `video-convert-context-menu`로 변경했습니다.
 
 ## 설치
 
@@ -69,7 +69,7 @@ FFmpeg/FFprobe가 있는 Windows에서 실행합니다. 임시 10비트 영상�
 
 ## English
 
-Convert videos from Windows Explorer to **ProRes 422 HQ 10-bit MOV** or **16-bit RGB PNG sequences**. Includes Korean/English UI, batch queues, progress and cancellation. The old 8-bit converter has been removed; the repository URL remains for existing users.
+Convert videos from Windows Explorer to **ProRes 422 HQ 10-bit MOV** or **16-bit RGB PNG sequences**. Includes Korean/English UI, batch queues, progress and cancellation. The old 8-bit converter has been removed; the repository is now named `video-convert-context-menu`.
 
 Requires Windows 10/11, Python 3.10+ with Tkinter, and FFmpeg/FFprobe. Install FFmpeg using the command above, reopen your terminal, then run `python install.py --lang en`. Installation is per-user and discovers Python automatically. Existing legacy menus are disabled to avoid duplicates.
 
