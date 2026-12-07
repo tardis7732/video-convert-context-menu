@@ -1,3 +1,13 @@
 __pycache__/
 *.pyc
 *.log
+queue/
+state/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.png
+*.exr
+Thumbs.db
+Desktop.ini
